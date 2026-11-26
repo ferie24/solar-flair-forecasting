@@ -1,1 +1,1 @@
-# solar-flair-prediction
+# solar-flair-forecasting
