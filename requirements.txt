@@ -1,0 +1,8 @@
+torch
+timm
+h5py
+pandas
+numpy
+scikit-learn
+python-dotenv
+tensorboard
